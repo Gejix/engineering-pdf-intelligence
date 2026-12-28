@@ -1,0 +1,16 @@
+drawing,key,characteristic,observed_mm,target_mm,lower_mm,upper_mm,delta_mm,status,reason,callout_mm,printed_label,suggested_key,file,page
+CW47-HVA-002,D05,External section width,450,500,497,503,-50,FLAG,47 mm below minimum,,External section width,,CW47-HVA-002.pdf,1
+CW47-HVA-003,D07,External section height,340,350,347,353,-10,FLAG,7 mm below minimum,,External section height,,CW47-HVA-003.pdf,1
+CW47-HVA-005,D01,P0 to P1   /   east,2528,2500,2492,2508,28,FLAG,20 mm above maximum,2528,P0 to P1 / east,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D06,External section width,475,450,447,453,25,FLAG,22 mm above maximum,,External section width,,CW47-HVA-005.pdf,1
+CW47-PIP-002,D02,P1 to P2   /   east,2422,2440,2435,2445,-18,FLAG,13 mm below minimum,2422,P1 to P2 / east,,CW47-PIP-002.pdf,1
+CW47-PIP-004,D01,P0 to P1   /   south,1775,1750,1745,1755,25,FLAG,20 mm above maximum,1775,P0 to P1 / south,,CW47-PIP-004.pdf,1
+CW47-PIP-004,D05,Insulation thickness,35,25,23,27,10,FLAG,8 mm above maximum,,Insulation thickness,,CW47-PIP-004.pdf,1
+CW47-PIP-006,D04,P3 to P4   /   drop,986,980,975,985,6,FLAG,1 mm above maximum,986,P3 to P4 / drop,,CW47-PIP-006.pdf,1
+CW47-PIP-008,D06,Insulation thickness,40,50,48,52,-10,FLAG,8 mm below minimum,,Insulation thickness,,CW47-PIP-008.pdf,1
+CW47-PIP-010,D03,P2 to P3   /   drop,1398,1420,1415,1425,-22,FLAG,17 mm below minimum,1398,P2 to P3 / drop,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D06,P5 to P6   /   east,2050,2030,2025,2035,20,FLAG,15 mm above maximum,2050,P5 to P6 / east,,CW47-PIP-010.pdf,1
+CW47-SEP-001,D06,N2 east of west tangent,3118,3100,3096,3104,18,FLAG,14 mm above maximum,,N2 east of west tangent,,CW47-SEP-001.pdf,1
+CW47-VAL-002,D02,Valve face to face,322,310,308,312,12,FLAG,10 mm above maximum,322,Valve face to face,,CW47-VAL-002.pdf,1
+CW47-VAL-004,D05,Vertical leg to outlet face,1284,1320,1315,1325,-36,FLAG,31 mm below minimum,1284,Vertical leg to outlet face,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D06,Body / operator above CL,360,345,340,350,15,FLAG,10 mm above maximum,,Body / operator above CL,,CW47-VAL-004.pdf,1

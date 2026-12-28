@@ -1,0 +1,143 @@
+drawing,key,characteristic,observed_mm,target_mm,lower_mm,upper_mm,delta_mm,status,reason,callout_mm,printed_label,suggested_key,file,page
+CW47-HVA-001,D01,P0 to P1   /   east,2800,2800,2792,2808,0,PASS,Within limits,2800,P0 to P1 / east,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D02,P1 to P2   /   south,2490,2490,2482,2498,0,PASS,Within limits,2490,P1 to P2 / south,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D03,P2 to P3   /   rise,1780,1780,1772,1788,0,PASS,Within limits,1780,P2 to P3 / rise,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D04,P3 to P4   /   east,2650,2650,2642,2658,0,PASS,Within limits,2650,P3 to P4 / east,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D05,External section width,600,600,597,603,0,PASS,Within limits,,External section width,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D06,External section height,350,350,347,353,0,PASS,Within limits,,External section height,,CW47-HVA-001.pdf,1
+CW47-HVA-001,D07,"Internal lining, per face",25,25,23,27,0,PASS,Within limits,,"Internal lining, per face",,CW47-HVA-001.pdf,1
+CW47-HVA-002,D01,P0 to P1   /   south,3260,3260,3252,3268,0,PASS,Within limits,3260,P0 to P1 / south,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D02,P1 to P2   /   east,2650,2650,2642,2658,0,PASS,Within limits,2650,P1 to P2 / east,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D03,P2 to P3   /   drop,1870,1870,1862,1878,0,PASS,Within limits,1870,P2 to P3 / drop,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D04,P3 to P4   /   south,2100,2100,2092,2108,0,PASS,Within limits,2100,P3 to P4 / south,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D05,External section width,450,500,497,503,-50,FLAG,47 mm below minimum,,External section width,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D06,External section height,300,300,297,303,0,PASS,Within limits,,External section height,,CW47-HVA-002.pdf,1
+CW47-HVA-002,D07,"Internal lining, per face",20,20,18,22,0,PASS,Within limits,,"Internal lining, per face",,CW47-HVA-002.pdf,1
+CW47-HVA-003,D01,P0 to P1   /   east,2310,2310,2302,2318,0,PASS,Within limits,2310,P0 to P1 / east,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D02,P1 to P2   /   south,2140,2140,2132,2148,0,PASS,Within limits,2140,P1 to P2 / south,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D03,P2 to P3   /   rise,1630,1630,1622,1638,0,PASS,Within limits,1630,P2 to P3 / rise,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D04,P3 to P4   /   south,2520,2520,2512,2528,0,PASS,Within limits,2520,P3 to P4 / south,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D05,P4 to P5   /   east,2650,2650,2642,2658,0,PASS,Within limits,2650,P4 to P5 / east,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D06,External section width,550,550,547,553,0,PASS,Within limits,,External section width,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D07,External section height,340,350,347,353,-10,FLAG,7 mm below minimum,,External section height,,CW47-HVA-003.pdf,1
+CW47-HVA-003,D08,"Internal lining, per face",25,25,23,27,0,PASS,Within limits,,"Internal lining, per face",,CW47-HVA-003.pdf,1
+CW47-HVA-004,D01,P0 to P1   /   south,2400,2400,2392,2408,0,PASS,Within limits,2400,P0 to P1 / south,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D02,P1 to P2   /   east,2970,2970,2962,2978,0,PASS,Within limits,2970,P1 to P2 / east,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D03,P2 to P3   /   drop,1697,1700,1692,1708,-3,PASS,Within limits,1697,P2 to P3 / drop,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D04,P3 to P4   /   east,2630,2630,2622,2638,0,PASS,Within limits,2630,P3 to P4 / east,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D05,External section width,700,700,697,703,0,PASS,Within limits,,External section width,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D06,External section height,450,450,447,453,0,PASS,Within limits,,External section height,,CW47-HVA-004.pdf,1
+CW47-HVA-004,D07,"Internal lining, per face",30,30,28,32,0,PASS,Within limits,,"Internal lining, per face",,CW47-HVA-004.pdf,1
+CW47-HVA-005,D01,P0 to P1   /   east,2528,2500,2492,2508,28,FLAG,20 mm above maximum,2528,P0 to P1 / east,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D02,P1 to P2   /   south,2740,2740,2732,2748,0,PASS,Within limits,2740,P1 to P2 / south,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D03,P2 to P3   /   east,2400,2400,2392,2408,0,PASS,Within limits,2400,P2 to P3 / east,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D04,P3 to P4   /   rise,1950,1950,1942,1958,0,PASS,Within limits,1950,P3 to P4 / rise,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D05,P4 to P5   /   south,2300,2300,2292,2308,0,PASS,Within limits,2300,P4 to P5 / south,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D06,External section width,475,450,447,453,25,FLAG,22 mm above maximum,,External section width,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D07,External section height,300,300,297,303,0,PASS,Within limits,,External section height,,CW47-HVA-005.pdf,1
+CW47-HVA-005,D08,"Internal lining, per face",20,20,18,22,0,PASS,Within limits,,"Internal lining, per face",,CW47-HVA-005.pdf,1
+CW47-PIP-001,D01,P0 to P1   /   east,2250,2250,2245,2255,0,PASS,Within limits,2250,P0 to P1 / east,,CW47-PIP-001.pdf,1
+CW47-PIP-001,D02,P1 to P2   /   south,1640,1640,1635,1645,0,PASS,Within limits,1640,P1 to P2 / south,,CW47-PIP-001.pdf,1
+CW47-PIP-001,D03,P2 to P3   /   rise,1250,1250,1245,1255,0,PASS,Within limits,1250,P2 to P3 / rise,,CW47-PIP-001.pdf,1
+CW47-PIP-001,D04,P3 to P4   /   east,1820,1820,1815,1825,0,PASS,Within limits,1820,P3 to P4 / east,,CW47-PIP-001.pdf,1
+CW47-PIP-001,D05,Insulation thickness,30,30,28,32,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-001.pdf,1
+CW47-PIP-002,D01,P0 to P1   /   south,1820,1820,1815,1825,0,PASS,Within limits,1820,P0 to P1 / south,,CW47-PIP-002.pdf,1
+CW47-PIP-002,D02,P1 to P2   /   east,2422,2440,2435,2445,-18,FLAG,13 mm below minimum,2422,P1 to P2 / east,,CW47-PIP-002.pdf,1
+CW47-PIP-002,D03,P2 to P3   /   drop,1140,1140,1135,1145,0,PASS,Within limits,1140,P2 to P3 / drop,,CW47-PIP-002.pdf,1
+CW47-PIP-002,D04,P3 to P4   /   south,1750,1750,1745,1755,0,PASS,Within limits,1750,P3 to P4 / south,,CW47-PIP-002.pdf,1
+CW47-PIP-002,D05,Insulation thickness,25,25,23,27,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-002.pdf,1
+CW47-PIP-003,D01,P0 to P1   /   east,2310,2310,2305,2315,0,PASS,Within limits,2310,P0 to P1 / east,,CW47-PIP-003.pdf,1
+CW47-PIP-003,D02,P1 to P2   /   rise,1620,1620,1615,1625,0,PASS,Within limits,1620,P1 to P2 / rise,,CW47-PIP-003.pdf,1
+CW47-PIP-003,D03,P2 to P3   /   south,1804,1800,1795,1805,4,PASS,Within limits,1804,P2 to P3 / south,,CW47-PIP-003.pdf,1
+CW47-PIP-003,D04,P3 to P4   /   east,2140,2140,2135,2145,0,PASS,Within limits,2140,P3 to P4 / east,,CW47-PIP-003.pdf,1
+CW47-PIP-003,D05,Insulation thickness,40,40,38,42,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-003.pdf,1
+CW47-PIP-004,D01,P0 to P1   /   south,1775,1750,1745,1755,25,FLAG,20 mm above maximum,1775,P0 to P1 / south,,CW47-PIP-004.pdf,1
+CW47-PIP-004,D02,P1 to P2   /   drop,1160,1160,1155,1165,0,PASS,Within limits,1160,P1 to P2 / drop,,CW47-PIP-004.pdf,1
+CW47-PIP-004,D03,P2 to P3   /   east,1910,1910,1905,1915,0,PASS,Within limits,1910,P2 to P3 / east,,CW47-PIP-004.pdf,1
+CW47-PIP-004,D04,P3 to P4   /   south,2420,2420,2415,2425,0,PASS,Within limits,2420,P3 to P4 / south,,CW47-PIP-004.pdf,1
+CW47-PIP-004,D05,Insulation thickness,35,25,23,27,10,FLAG,8 mm above maximum,,Insulation thickness,,CW47-PIP-004.pdf,1
+CW47-PIP-005,D01,P0 to P1   /   east,2150,2150,2145,2155,0,PASS,Within limits,2150,P0 to P1 / east,,CW47-PIP-005.pdf,1
+CW47-PIP-005,D02,P1 to P2   /   south,1550,1550,1545,1555,0,PASS,Within limits,1550,P1 to P2 / south,,CW47-PIP-005.pdf,1
+CW47-PIP-005,D03,P2 to P3   /   east,1400,1400,1395,1405,0,PASS,Within limits,1400,P2 to P3 / east,,CW47-PIP-005.pdf,1
+CW47-PIP-005,D04,P3 to P4   /   rise,1100,1100,1095,1105,0,PASS,Within limits,1100,P3 to P4 / rise,,CW47-PIP-005.pdf,1
+CW47-PIP-005,D05,P4 to P5   /   east,1890,1890,1885,1895,0,PASS,Within limits,1890,P4 to P5 / east,,CW47-PIP-005.pdf,1
+CW47-PIP-005,D06,Insulation thickness,25,25,23,27,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-005.pdf,1
+CW47-PIP-006,D01,P0 to P1   /   south,1870,1870,1865,1875,0,PASS,Within limits,1870,P0 to P1 / south,,CW47-PIP-006.pdf,1
+CW47-PIP-006,D02,P1 to P2   /   east,1330,1330,1325,1335,0,PASS,Within limits,1330,P1 to P2 / east,,CW47-PIP-006.pdf,1
+CW47-PIP-006,D03,P2 to P3   /   south,1730,1730,1725,1735,0,PASS,Within limits,1730,P2 to P3 / south,,CW47-PIP-006.pdf,1
+CW47-PIP-006,D04,P3 to P4   /   drop,986,980,975,985,6,FLAG,1 mm above maximum,986,P3 to P4 / drop,,CW47-PIP-006.pdf,1
+CW47-PIP-006,D05,P4 to P5   /   south,1950,1950,1945,1955,0,PASS,Within limits,1950,P4 to P5 / south,,CW47-PIP-006.pdf,1
+CW47-PIP-006,D06,Insulation thickness,30,30,28,32,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-006.pdf,1
+CW47-PIP-007,D01,P0 to P1   /   east,2350,2350,2345,2355,0,PASS,Within limits,2350,P0 to P1 / east,,CW47-PIP-007.pdf,1
+CW47-PIP-007,D02,P1 to P2   /   south,1550,1550,1545,1555,0,PASS,Within limits,1550,P1 to P2 / south,,CW47-PIP-007.pdf,1
+CW47-PIP-007,D03,P2 to P3   /   east,1750,1750,1745,1755,0,PASS,Within limits,1750,P2 to P3 / east,,CW47-PIP-007.pdf,1
+CW47-PIP-007,D04,P3 to P4   /   drop,1210,1210,1205,1215,0,PASS,Within limits,1210,P3 to P4 / drop,,CW47-PIP-007.pdf,1
+CW47-PIP-007,D05,P4 to P5   /   south,1950,1950,1945,1955,0,PASS,Within limits,1950,P4 to P5 / south,,CW47-PIP-007.pdf,1
+CW47-PIP-007,D06,Insulation thickness,20,20,18,22,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-007.pdf,1
+CW47-PIP-008,D01,P0 to P1   /   south,2100,2100,2095,2105,0,PASS,Within limits,2100,P0 to P1 / south,,CW47-PIP-008.pdf,1
+CW47-PIP-008,D02,P1 to P2   /   east,1890,1890,1885,1895,0,PASS,Within limits,1890,P1 to P2 / east,,CW47-PIP-008.pdf,1
+CW47-PIP-008,D03,P2 to P3   /   rise,1440,1440,1435,1445,0,PASS,Within limits,1440,P2 to P3 / rise,,CW47-PIP-008.pdf,1
+CW47-PIP-008,D04,P3 to P4   /   east,1950,1950,1945,1955,0,PASS,Within limits,1950,P3 to P4 / east,,CW47-PIP-008.pdf,1
+CW47-PIP-008,D05,P4 to P5   /   south,1620,1620,1615,1625,0,PASS,Within limits,1620,P4 to P5 / south,,CW47-PIP-008.pdf,1
+CW47-PIP-008,D06,Insulation thickness,40,50,48,52,-10,FLAG,8 mm below minimum,,Insulation thickness,,CW47-PIP-008.pdf,1
+CW47-PIP-009,D01,P0 to P1   /   east,1720,1720,1715,1725,0,PASS,Within limits,1720,P0 to P1 / east,,CW47-PIP-009.pdf,1
+CW47-PIP-009,D02,P1 to P2   /   south,2135,2130,2125,2135,5,PASS,Within limits,2135,P1 to P2 / south,,CW47-PIP-009.pdf,1
+CW47-PIP-009,D03,P2 to P3   /   rise,1225,1230,1225,1235,-5,PASS,Within limits,1225,P2 to P3 / rise,,CW47-PIP-009.pdf,1
+CW47-PIP-009,D04,P3 to P4   /   east,1860,1860,1855,1865,0,PASS,Within limits,1860,P3 to P4 / east,,CW47-PIP-009.pdf,1
+CW47-PIP-009,D05,P4 to P5   /   south,2090,2090,2085,2095,0,PASS,Within limits,2090,P4 to P5 / south,,CW47-PIP-009.pdf,1
+CW47-PIP-009,D06,Insulation thickness,40,40,38,42,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-009.pdf,1
+CW47-PIP-010,D01,P0 to P1   /   south,2600,2600,2595,2605,0,PASS,Within limits,2600,P0 to P1 / south,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D02,P1 to P2   /   east,2160,2160,2155,2165,0,PASS,Within limits,2160,P1 to P2 / east,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D03,P2 to P3   /   drop,1398,1420,1415,1425,-22,FLAG,17 mm below minimum,1398,P2 to P3 / drop,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D04,P3 to P4   /   east,1770,1770,1765,1775,0,PASS,Within limits,1770,P3 to P4 / east,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D05,P4 to P5   /   south,1460,1460,1455,1465,0,PASS,Within limits,1460,P4 to P5 / south,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D06,P5 to P6   /   east,2050,2030,2025,2035,20,FLAG,15 mm above maximum,2050,P5 to P6 / east,,CW47-PIP-010.pdf,1
+CW47-PIP-010,D07,Insulation thickness,40,40,38,42,0,PASS,Within limits,,Insulation thickness,,CW47-PIP-010.pdf,1
+CW47-PUM-001,D01,Skid length,2200,2200,2195,2205,0,PASS,Within limits,2200,Skid length,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D02,Skid width,850,850,845,855,0,PASS,Within limits,850,Skid width,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D03,Skid top elevation,145,145,142,148,0,PASS,Within limits,,Skid top elevation,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D04,Suction axis elevation,525,525,521,529,0,PASS,Within limits,525,Suction axis elevation,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D05,Discharge face elevation,890,890,885,895,0,PASS,Within limits,,Discharge face elevation,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D06,Discharge east of datum,1640,1640,1635,1645,0,PASS,Within limits,1640,Discharge east of datum,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D07,Suction face east of datum,2370,2370,2365,2375,0,PASS,Within limits,,Suction face east of datum,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D08,Longitudinal anchor pitch,2000,2000,1997,2003,0,PASS,Within limits,,Longitudinal anchor pitch,,CW47-PUM-001.pdf,1
+CW47-PUM-001,D09,Transverse anchor pitch,690,690,687,693,0,PASS,Within limits,,Transverse anchor pitch,,CW47-PUM-001.pdf,1
+CW47-SEP-001,D01,Shell tangent length,4000,4000,3992,4008,0,PASS,Within limits,4000,Shell tangent length,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D02,Outside diameter,1400,1400,1396,1404,0,PASS,Within limits,1400,Outside diameter,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D03,Axis above support plane,1300,1300,1295,1305,0,PASS,Within limits,1300,Axis above support plane,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D04,Saddle centre spacing,2800,2800,2795,2805,0,PASS,Within limits,2800,Saddle centre spacing,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D05,N1 east of west tangent,650,650,646,654,0,PASS,Within limits,,N1 east of west tangent,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D06,N2 east of west tangent,3118,3100,3096,3104,18,FLAG,14 mm above maximum,,N2 east of west tangent,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D07,Top nozzle face elevation,2300,2300,2295,2305,0,PASS,Within limits,,Top nozzle face elevation,,CW47-SEP-001.pdf,1
+CW47-SEP-001,D08,"End head projection, each",350,350,347,353,0,PASS,Within limits,,"End head projection, each",,CW47-SEP-001.pdf,1
+CW47-SEP-001,D09,N3 axial projection beyond head,250,250,246,254,0,PASS,Within limits,,N3 axial projection beyond head,,CW47-SEP-001.pdf,1
+CW47-VAL-001,D01,Inlet face to valve inlet,1240,1240,1235,1245,0,PASS,Within limits,1240,Inlet face to valve inlet,,CW47-VAL-001.pdf,1
+CW47-VAL-001,D02,Valve face to face,300,300,298,302,0,PASS,Within limits,300,Valve face to face,,CW47-VAL-001.pdf,1
+CW47-VAL-001,D03,Valve outlet to elbow CL,1060,1060,1055,1065,0,PASS,Within limits,1060,Valve outlet to elbow CL,,CW47-VAL-001.pdf,1
+CW47-VAL-001,D04,Offset between elbow CLs,1560,1560,1555,1565,0,PASS,Within limits,1560,Offset between elbow CLs,,CW47-VAL-001.pdf,1
+CW47-VAL-001,D05,Vertical leg to outlet face,910,910,905,915,0,PASS,Within limits,910,Vertical leg to outlet face,,CW47-VAL-001.pdf,1
+CW47-VAL-001,D06,Body / operator above CL,470,470,465,475,0,PASS,Within limits,,Body / operator above CL,,CW47-VAL-001.pdf,1
+CW47-VAL-002,D01,Inlet face to valve inlet,1150,1150,1145,1155,0,PASS,Within limits,1150,Inlet face to valve inlet,,CW47-VAL-002.pdf,1
+CW47-VAL-002,D02,Valve face to face,322,310,308,312,12,FLAG,10 mm above maximum,322,Valve face to face,,CW47-VAL-002.pdf,1
+CW47-VAL-002,D03,Valve outlet to elbow CL,980,980,975,985,0,PASS,Within limits,980,Valve outlet to elbow CL,,CW47-VAL-002.pdf,1
+CW47-VAL-002,D04,Offset between elbow CLs,1400,1400,1395,1405,0,PASS,Within limits,1400,Offset between elbow CLs,,CW47-VAL-002.pdf,1
+CW47-VAL-002,D05,Vertical leg to outlet face,1150,1150,1145,1155,0,PASS,Within limits,1150,Vertical leg to outlet face,,CW47-VAL-002.pdf,1
+CW47-VAL-002,D06,Body / operator above CL,360,360,355,365,0,PASS,Within limits,,Body / operator above CL,,CW47-VAL-002.pdf,1
+CW47-VAL-003,D01,Inlet face to valve inlet,1473,1470,1465,1475,3,PASS,Within limits,1473,Inlet face to valve inlet,,CW47-VAL-003.pdf,1
+CW47-VAL-003,D02,Valve face to face,400,400,398,402,0,PASS,Within limits,400,Valve face to face,,CW47-VAL-003.pdf,1
+CW47-VAL-003,D03,Valve outlet to elbow CL,1230,1230,1225,1235,0,PASS,Within limits,1230,Valve outlet to elbow CL,,CW47-VAL-003.pdf,1
+CW47-VAL-003,D04,Offset between elbow CLs,1740,1740,1735,1745,0,PASS,Within limits,1740,Offset between elbow CLs,,CW47-VAL-003.pdf,1
+CW47-VAL-003,D05,Vertical leg to outlet face,960,960,955,965,0,PASS,Within limits,960,Vertical leg to outlet face,,CW47-VAL-003.pdf,1
+CW47-VAL-003,D06,Body / operator above CL,240,240,235,245,0,PASS,Within limits,,Body / operator above CL,,CW47-VAL-003.pdf,1
+CW47-VAL-004,D01,Inlet face to valve inlet,1620,1620,1615,1625,0,PASS,Within limits,1620,Inlet face to valve inlet,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D02,Valve face to face,180,180,178,182,0,PASS,Within limits,180,Valve face to face,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D03,Valve outlet to elbow CL,1300,1300,1295,1305,0,PASS,Within limits,1300,Valve outlet to elbow CL,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D04,Offset between elbow CLs,1610,1610,1605,1615,0,PASS,Within limits,1610,Offset between elbow CLs,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D05,Vertical leg to outlet face,1284,1320,1315,1325,-36,FLAG,31 mm below minimum,1284,Vertical leg to outlet face,,CW47-VAL-004.pdf,1
+CW47-VAL-004,D06,Body / operator above CL,360,345,340,350,15,FLAG,10 mm above maximum,,Body / operator above CL,,CW47-VAL-004.pdf,1
+CW47-VAL-005,D01,Inlet face to valve inlet,950,950,945,955,0,PASS,Within limits,950,Inlet face to valve inlet,,CW47-VAL-005.pdf,1
+CW47-VAL-005,D02,Valve face to face,178,178,176,180,0,PASS,Within limits,178,Valve face to face,,CW47-VAL-005.pdf,1
+CW47-VAL-005,D03,Valve outlet to elbow CL,940,940,935,945,0,PASS,Within limits,940,Valve outlet to elbow CL,,CW47-VAL-005.pdf,1
+CW47-VAL-005,D04,Offset between elbow CLs,1200,1200,1195,1205,0,PASS,Within limits,1200,Offset between elbow CLs,,CW47-VAL-005.pdf,1
+CW47-VAL-005,D05,Vertical leg to outlet face,830,830,825,835,0,PASS,Within limits,830,Vertical leg to outlet face,,CW47-VAL-005.pdf,1
+CW47-VAL-005,D06,Body / operator above CL,190,190,185,195,0,PASS,Within limits,,Body / operator above CL,,CW47-VAL-005.pdf,1

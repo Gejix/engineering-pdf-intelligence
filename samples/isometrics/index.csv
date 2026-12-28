@@ -1,0 +1,23 @@
+drawing,family,title,tag,service
+CW47-VAL-001,Valve,Gate valve station  /  Filter isolation,GV-401,Water service    /    Line VW-401
+CW47-VAL-002,Valve,Globe valve station  /  Bypass throttling,GLV-402,Water service    /    Line VW-402
+CW47-VAL-003,Valve,Check valve station  /  Discharge non-return,NRV-403,Water service    /    Line VW-403
+CW47-VAL-004,Valve,Butterfly valve station  /  Return header,BFV-404,Water service    /    Line VW-404
+CW47-VAL-005,Valve,Ball valve station  /  Sample take-off,BV-405,Water service    /    Line VW-405
+CW47-PIP-001,Pipe,Filter inlet  /  Routed spool,L-401-DN100,Water services    /    Rack R-01
+CW47-PIP-002,Pipe,Treated water return  /  Routed spool,L-402-DN80,Water services    /    Rack R-02
+CW47-PIP-003,Pipe,Backwash discharge  /  Routed spool,L-403-DN150,Water services    /    Rack R-03
+CW47-PIP-004,Pipe,Cooling loop supply  /  Routed spool,L-404-DN65,Water services    /    Rack R-04
+CW47-PIP-005,Pipe,Service water bypass  /  Routed spool,L-405-DN50,Water services    /    Rack R-05
+CW47-PIP-006,Pipe,Washdown header  /  Routed spool,L-406-DN100,Water services    /    Rack R-06
+CW47-PIP-007,Pipe,Drain collection  /  Routed spool,L-407-DN125,Water services    /    Rack R-07
+CW47-PIP-008,Pipe,Chilled water flow  /  Routed spool,L-408-DN200,Water services    /    Rack R-08
+CW47-PIP-009,Pipe,Heat recovery return  /  Routed spool,L-409-DN80,Water services    /    Rack R-09
+CW47-PIP-010,Pipe,Water transfer  /  Routed spool,L-410-DN150,Water services    /    Rack R-10
+CW47-HVA-001,HVAC,Supply air  /  Rectangular duct,AHU-04 / D-01,Air distribution    /    Zone M-01
+CW47-HVA-002,HVAC,Extract air  /  Rectangular duct,AHU-04 / D-02,Air distribution    /    Zone M-02
+CW47-HVA-003,HVAC,Return air  /  Rectangular duct,AHU-04 / D-03,Air distribution    /    Zone M-03
+CW47-HVA-004,HVAC,Fresh air intake  /  Rectangular duct,AHU-04 / D-04,Air distribution    /    Zone M-04
+CW47-HVA-005,HVAC,Workshop exhaust  /  Rectangular duct,AHU-04 / D-05,Air distribution    /    Zone M-05
+CW47-SEP-001,Separator,Horizontal separator  /  Nozzle orientation and supports,V-401,Air and water separation
+CW47-PUM-001,Pump,End-suction pump  /  Skid and connection layout,P-401A,Recovered water transfer

@@ -1,2 +1,5 @@
-pypdf
-reportlab
+# Tested with Python 3.12. The change-record notebook uses the first two.
+pypdf>=5
+reportlab>=4.2,<5
+PyMuPDF>=1.26.6,<2
+scikit-learn>=1.5,<2

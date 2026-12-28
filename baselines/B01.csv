@@ -1,0 +1,143 @@
+drawing,family,key,characteristic,unit,target_mm,minus_mm,plus_mm
+CW47-VAL-001,Valve,D01,Inlet face to valve inlet,mm,1240,5,5
+CW47-VAL-001,Valve,D02,Valve face to face,mm,300,2,2
+CW47-VAL-001,Valve,D03,Valve outlet to elbow CL,mm,1060,5,5
+CW47-VAL-001,Valve,D04,Offset between elbow CLs,mm,1560,5,5
+CW47-VAL-001,Valve,D05,Vertical leg to outlet face,mm,910,5,5
+CW47-VAL-001,Valve,D06,Body / operator above CL,mm,470,5,5
+CW47-VAL-002,Valve,D01,Inlet face to valve inlet,mm,1150,5,5
+CW47-VAL-002,Valve,D02,Valve face to face,mm,310,2,2
+CW47-VAL-002,Valve,D03,Valve outlet to elbow CL,mm,980,5,5
+CW47-VAL-002,Valve,D04,Offset between elbow CLs,mm,1400,5,5
+CW47-VAL-002,Valve,D05,Vertical leg to outlet face,mm,1150,5,5
+CW47-VAL-002,Valve,D06,Body / operator above CL,mm,360,5,5
+CW47-VAL-003,Valve,D01,Inlet face to valve inlet,mm,1470,5,5
+CW47-VAL-003,Valve,D02,Valve face to face,mm,400,2,2
+CW47-VAL-003,Valve,D03,Valve outlet to elbow CL,mm,1230,5,5
+CW47-VAL-003,Valve,D04,Offset between elbow CLs,mm,1740,5,5
+CW47-VAL-003,Valve,D05,Vertical leg to outlet face,mm,960,5,5
+CW47-VAL-003,Valve,D06,Body / operator above CL,mm,240,5,5
+CW47-VAL-004,Valve,D01,Inlet face to valve inlet,mm,1620,5,5
+CW47-VAL-004,Valve,D02,Valve face to face,mm,180,2,2
+CW47-VAL-004,Valve,D03,Valve outlet to elbow CL,mm,1300,5,5
+CW47-VAL-004,Valve,D04,Offset between elbow CLs,mm,1610,5,5
+CW47-VAL-004,Valve,D05,Vertical leg to outlet face,mm,1320,5,5
+CW47-VAL-004,Valve,D06,Body / operator above CL,mm,345,5,5
+CW47-VAL-005,Valve,D01,Inlet face to valve inlet,mm,950,5,5
+CW47-VAL-005,Valve,D02,Valve face to face,mm,178,2,2
+CW47-VAL-005,Valve,D03,Valve outlet to elbow CL,mm,940,5,5
+CW47-VAL-005,Valve,D04,Offset between elbow CLs,mm,1200,5,5
+CW47-VAL-005,Valve,D05,Vertical leg to outlet face,mm,830,5,5
+CW47-VAL-005,Valve,D06,Body / operator above CL,mm,190,5,5
+CW47-PIP-001,Pipe,D01,P0 to P1   /   east,mm,2250,5,5
+CW47-PIP-001,Pipe,D02,P1 to P2   /   south,mm,1640,5,5
+CW47-PIP-001,Pipe,D03,P2 to P3   /   rise,mm,1250,5,5
+CW47-PIP-001,Pipe,D04,P3 to P4   /   east,mm,1820,5,5
+CW47-PIP-001,Pipe,D05,Insulation thickness,mm,30,2,2
+CW47-PIP-002,Pipe,D01,P0 to P1   /   south,mm,1820,5,5
+CW47-PIP-002,Pipe,D02,P1 to P2   /   east,mm,2440,5,5
+CW47-PIP-002,Pipe,D03,P2 to P3   /   drop,mm,1140,5,5
+CW47-PIP-002,Pipe,D04,P3 to P4   /   south,mm,1750,5,5
+CW47-PIP-002,Pipe,D05,Insulation thickness,mm,25,2,2
+CW47-PIP-003,Pipe,D01,P0 to P1   /   east,mm,2310,5,5
+CW47-PIP-003,Pipe,D02,P1 to P2   /   rise,mm,1620,5,5
+CW47-PIP-003,Pipe,D03,P2 to P3   /   south,mm,1800,5,5
+CW47-PIP-003,Pipe,D04,P3 to P4   /   east,mm,2140,5,5
+CW47-PIP-003,Pipe,D05,Insulation thickness,mm,40,2,2
+CW47-PIP-004,Pipe,D01,P0 to P1   /   south,mm,1750,5,5
+CW47-PIP-004,Pipe,D02,P1 to P2   /   drop,mm,1160,5,5
+CW47-PIP-004,Pipe,D03,P2 to P3   /   east,mm,1910,5,5
+CW47-PIP-004,Pipe,D04,P3 to P4   /   south,mm,2420,5,5
+CW47-PIP-004,Pipe,D05,Insulation thickness,mm,25,2,2
+CW47-PIP-005,Pipe,D01,P0 to P1   /   east,mm,2150,5,5
+CW47-PIP-005,Pipe,D02,P1 to P2   /   south,mm,1550,5,5
+CW47-PIP-005,Pipe,D03,P2 to P3   /   east,mm,1400,5,5
+CW47-PIP-005,Pipe,D04,P3 to P4   /   rise,mm,1100,5,5
+CW47-PIP-005,Pipe,D05,P4 to P5   /   east,mm,1890,5,5
+CW47-PIP-005,Pipe,D06,Insulation thickness,mm,25,2,2
+CW47-PIP-006,Pipe,D01,P0 to P1   /   south,mm,1870,5,5
+CW47-PIP-006,Pipe,D02,P1 to P2   /   east,mm,1330,5,5
+CW47-PIP-006,Pipe,D03,P2 to P3   /   south,mm,1730,5,5
+CW47-PIP-006,Pipe,D04,P3 to P4   /   drop,mm,980,5,5
+CW47-PIP-006,Pipe,D05,P4 to P5   /   south,mm,1950,5,5
+CW47-PIP-006,Pipe,D06,Insulation thickness,mm,30,2,2
+CW47-PIP-007,Pipe,D01,P0 to P1   /   east,mm,2350,5,5
+CW47-PIP-007,Pipe,D02,P1 to P2   /   south,mm,1550,5,5
+CW47-PIP-007,Pipe,D03,P2 to P3   /   east,mm,1750,5,5
+CW47-PIP-007,Pipe,D04,P3 to P4   /   drop,mm,1210,5,5
+CW47-PIP-007,Pipe,D05,P4 to P5   /   south,mm,1950,5,5
+CW47-PIP-007,Pipe,D06,Insulation thickness,mm,20,2,2
+CW47-PIP-008,Pipe,D01,P0 to P1   /   south,mm,2100,5,5
+CW47-PIP-008,Pipe,D02,P1 to P2   /   east,mm,1890,5,5
+CW47-PIP-008,Pipe,D03,P2 to P3   /   rise,mm,1440,5,5
+CW47-PIP-008,Pipe,D04,P3 to P4   /   east,mm,1950,5,5
+CW47-PIP-008,Pipe,D05,P4 to P5   /   south,mm,1620,5,5
+CW47-PIP-008,Pipe,D06,Insulation thickness,mm,50,2,2
+CW47-PIP-009,Pipe,D01,P0 to P1   /   east,mm,1720,5,5
+CW47-PIP-009,Pipe,D02,P1 to P2   /   south,mm,2130,5,5
+CW47-PIP-009,Pipe,D03,P2 to P3   /   rise,mm,1230,5,5
+CW47-PIP-009,Pipe,D04,P3 to P4   /   east,mm,1860,5,5
+CW47-PIP-009,Pipe,D05,P4 to P5   /   south,mm,2090,5,5
+CW47-PIP-009,Pipe,D06,Insulation thickness,mm,40,2,2
+CW47-PIP-010,Pipe,D01,P0 to P1   /   south,mm,2600,5,5
+CW47-PIP-010,Pipe,D02,P1 to P2   /   east,mm,2160,5,5
+CW47-PIP-010,Pipe,D03,P2 to P3   /   drop,mm,1420,5,5
+CW47-PIP-010,Pipe,D04,P3 to P4   /   east,mm,1770,5,5
+CW47-PIP-010,Pipe,D05,P4 to P5   /   south,mm,1460,5,5
+CW47-PIP-010,Pipe,D06,P5 to P6   /   east,mm,2030,5,5
+CW47-PIP-010,Pipe,D07,Insulation thickness,mm,40,2,2
+CW47-HVA-001,HVAC,D01,P0 to P1   /   east,mm,2800,8,8
+CW47-HVA-001,HVAC,D02,P1 to P2   /   south,mm,2490,8,8
+CW47-HVA-001,HVAC,D03,P2 to P3   /   rise,mm,1780,8,8
+CW47-HVA-001,HVAC,D04,P3 to P4   /   east,mm,2650,8,8
+CW47-HVA-001,HVAC,D05,External section width,mm,600,3,3
+CW47-HVA-001,HVAC,D06,External section height,mm,350,3,3
+CW47-HVA-001,HVAC,D07,"Internal lining, per face",mm,25,2,2
+CW47-HVA-002,HVAC,D01,P0 to P1   /   south,mm,3260,8,8
+CW47-HVA-002,HVAC,D02,P1 to P2   /   east,mm,2650,8,8
+CW47-HVA-002,HVAC,D03,P2 to P3   /   drop,mm,1870,8,8
+CW47-HVA-002,HVAC,D04,P3 to P4   /   south,mm,2100,8,8
+CW47-HVA-002,HVAC,D05,External section width,mm,500,3,3
+CW47-HVA-002,HVAC,D06,External section height,mm,300,3,3
+CW47-HVA-002,HVAC,D07,"Internal lining, per face",mm,20,2,2
+CW47-HVA-003,HVAC,D01,P0 to P1   /   east,mm,2310,8,8
+CW47-HVA-003,HVAC,D02,P1 to P2   /   south,mm,2140,8,8
+CW47-HVA-003,HVAC,D03,P2 to P3   /   rise,mm,1630,8,8
+CW47-HVA-003,HVAC,D04,P3 to P4   /   south,mm,2520,8,8
+CW47-HVA-003,HVAC,D05,P4 to P5   /   east,mm,2650,8,8
+CW47-HVA-003,HVAC,D06,External section width,mm,550,3,3
+CW47-HVA-003,HVAC,D07,External section height,mm,350,3,3
+CW47-HVA-003,HVAC,D08,"Internal lining, per face",mm,25,2,2
+CW47-HVA-004,HVAC,D01,P0 to P1   /   south,mm,2400,8,8
+CW47-HVA-004,HVAC,D02,P1 to P2   /   east,mm,2970,8,8
+CW47-HVA-004,HVAC,D03,P2 to P3   /   drop,mm,1700,8,8
+CW47-HVA-004,HVAC,D04,P3 to P4   /   east,mm,2630,8,8
+CW47-HVA-004,HVAC,D05,External section width,mm,700,3,3
+CW47-HVA-004,HVAC,D06,External section height,mm,450,3,3
+CW47-HVA-004,HVAC,D07,"Internal lining, per face",mm,30,2,2
+CW47-HVA-005,HVAC,D01,P0 to P1   /   east,mm,2500,8,8
+CW47-HVA-005,HVAC,D02,P1 to P2   /   south,mm,2740,8,8
+CW47-HVA-005,HVAC,D03,P2 to P3   /   east,mm,2400,8,8
+CW47-HVA-005,HVAC,D04,P3 to P4   /   rise,mm,1950,8,8
+CW47-HVA-005,HVAC,D05,P4 to P5   /   south,mm,2300,8,8
+CW47-HVA-005,HVAC,D06,External section width,mm,450,3,3
+CW47-HVA-005,HVAC,D07,External section height,mm,300,3,3
+CW47-HVA-005,HVAC,D08,"Internal lining, per face",mm,20,2,2
+CW47-SEP-001,Separator,D01,Shell tangent length,mm,4000,8,8
+CW47-SEP-001,Separator,D02,Outside diameter,mm,1400,4,4
+CW47-SEP-001,Separator,D03,Axis above support plane,mm,1300,5,5
+CW47-SEP-001,Separator,D04,Saddle centre spacing,mm,2800,5,5
+CW47-SEP-001,Separator,D05,N1 east of west tangent,mm,650,4,4
+CW47-SEP-001,Separator,D06,N2 east of west tangent,mm,3100,4,4
+CW47-SEP-001,Separator,D07,Top nozzle face elevation,mm,2300,5,5
+CW47-SEP-001,Separator,D08,"End head projection, each",mm,350,3,3
+CW47-SEP-001,Separator,D09,N3 axial projection beyond head,mm,250,4,4
+CW47-PUM-001,Pump,D01,Skid length,mm,2200,5,5
+CW47-PUM-001,Pump,D02,Skid width,mm,850,5,5
+CW47-PUM-001,Pump,D03,Skid top elevation,mm,145,3,3
+CW47-PUM-001,Pump,D04,Suction axis elevation,mm,525,4,4
+CW47-PUM-001,Pump,D05,Discharge face elevation,mm,890,5,5
+CW47-PUM-001,Pump,D06,Discharge east of datum,mm,1640,5,5
+CW47-PUM-001,Pump,D07,Suction face east of datum,mm,2370,5,5
+CW47-PUM-001,Pump,D08,Longitudinal anchor pitch,mm,2000,3,3
+CW47-PUM-001,Pump,D09,Transverse anchor pitch,mm,690,3,3

@@ -1,0 +1,21 @@
+family,description
+Pipe,water line spool with flanges
+Pipe,routed pipe runs with insulation
+Pipe,pipe elbow with jacket
+Pipe,spool layout and tie-in flange
+Valve,isolating valve and gasket set
+Valve,non-return check valve station
+Valve,globe valve and stud set
+Valve,flanged inlet valve
+HVAC,duct sections with lining
+HVAC,air supply duct
+HVAC,acoustic lining on rectangular duct
+HVAC,air return and terminal frame
+Separator,separator shell with saddle
+Separator,horizontal vessel inlet neck
+Separator,vent nozzle and dished head
+Separator,shell and support saddle
+Pump,skid mounted pump
+Pump,pump casing and coupling
+Pump,driver motor skid
+Pump,coupling and guard on base

@@ -1,41 +1,86 @@
 # Engineering PDF Intelligence
 
-A practical introduction to turning engineering change documents into a traceable, validated register using Python. The example runs locally, without a cloud AI service.
+Check dimensions on engineering drawings and build a traceable register of change records. Both examples run locally in Python. Every result can be traced to a source PDF.
 
-## What it does
+[Browse the samples](samples/README.md) · [Open all 22 drawings](examples/isometrics/Cairnwell_Isometrics.pdf) · [See the notebook results](isometric_drawing_review.ipynb) · [View the exceptions](examples/isometrics/exceptions.csv)
 
-- Generates four fictional, text-based engineering PDFs.
-- Extracts reference, title and discipline while retaining the source filename.
-- Flags missing or ambiguous fields, unexpected reference formats, unknown disciplines and duplicates.
-- Exports a CSV register and tests the four expected outcomes.
+## How far outside tolerance is this valve?
 
-## Run the demonstration
+The globe valve on [CW47-VAL-002](samples/isometrics/CW47-VAL-002.pdf) measures **322 mm** between its faces. Find D02 between P1 and P2, then check the same value in the schedule on the right.
 
-Clone this repository or download its ZIP archive. In a dedicated Python environment, run:
+[![CW47-VAL-002 globe valve isometric with a face-to-face dimension of 322 mm](examples/isometrics/globe-valve.png)](samples/isometrics/CW47-VAL-002.pdf)
+
+| Dimension | Target | Permitted range | Printed value | Result |
+| --- | ---: | ---: | ---: | --- |
+| D02 · Valve face to face | 310 mm | 308–312 mm | 322 mm | **FLAG** · 10 mm above maximum |
+
+The valve is 12 mm above nominal. The [control schedule](baselines/B01.csv) permits 2 mm above nominal, leaving **10 mm outside tolerance**. For a passing example, [CW47-PIP-009](samples/isometrics/CW47-PIP-009.pdf) has two measurements exactly on their limits.
+
+## Cairnwell Process Works sample results
+
+The fictional CW-47 project contains 22 dimensioned A3 isometrics. The checker reads **142 dimensions** and finds **15 exceptions on 11 sheets**. A sheet with several exceptions counts once in the flagged column.
+
+| Drawing type | Sheets | Pass | Flagged | Dimensions checked | Exceptions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Valve](samples/isometrics/README.md#valve-stations) | 5 | 3 | 2 | 30 | 3 |
+| [Separator](samples/isometrics/CW47-SEP-001.pdf) | 1 | 0 | 1 | 9 | 1 |
+| [Pump](samples/isometrics/CW47-PUM-001.pdf) | 1 | 1 | 0 | 9 | 0 |
+| [Pipework](samples/isometrics/README.md#pipework) | 10 | 5 | 5 | 57 | 7 |
+| [HVAC](samples/isometrics/README.md#hvac-ductwork) | 5 | 2 | 3 | 37 | 4 |
+| **Total** | **22** | **11** | **11** | **142** | **15** |
+
+[Drawing index](samples/isometrics/README.md) · [Sheet summary](examples/isometrics/summary.csv) · [All readings](examples/isometrics/measurements.csv) · [Adjust the baseline](baselines/README.md)
+
+## Run the checker
+
+Clone this repository or download and extract the ZIP. In the repository root, use a virtual environment with Python 3.12.
 
 ```bash
 python -m pip install -r requirements.txt
+python -m isometric_review
+```
+
+The default run reads the individual PDFs in [samples/isometrics](samples/isometrics) and writes three CSV files to `reports/`. Start with `summary.csv` for missing sheets, duplicate IDs or category issues. Use `exceptions.csv` for individual flagged or uncertain readings and `measurements.csv` for the full audit trail.
+
+To check just the globe valve, use a separate output folder.
+
+```bash
+python -m isometric_review samples/isometrics/CW47-VAL-002.pdf --subset --out reports/valve
+```
+
+The same checker accepts a multipage PDF. Omit `--subset` for a complete issue so missing drawings are reported. A run with unreadable or unresolved inputs exits with code 2. Add `--strict` for exit code 1 on measured flags. Otherwise a completed run can return 0 with flags.
+
+## Where machine learning helps
+
+1. **Read the evidence.** PyMuPDF extracts the title-block ID, schedule, labels and values. It checks 102 repeated dimension callouts against their schedule entries.
+2. **Suggest the family.** A TF–IDF and multinomial naïve Bayes model learns from [20 fictional descriptions](isometric_review/training.csv). It uses the drawing title and component descriptions. A separate text similarity check suggests a likely key when a label changes.
+3. **Check the numbers.** The drawing ID and key select the B01 reference. Decimal arithmetic applies the explicit limits. No model can change a tolerance or silently accept a conflicting label.
+
+**PASS** means the checked readings fall inside the inclusive limits. **FLAG** identifies an out-of-range value. **REVIEW** asks a person to resolve uncertain evidence. A sheet can require review and still contain flagged measurements.
+
+## Explore both notebooks
+
+```bash
 python -m pip install jupyterlab
 jupyter lab
 ```
 
-Open [engineering_pdf_extraction.ipynb](engineering_pdf_extraction.ipynb) and run all cells. The notebook recreates the sample PDFs and CSV in its working folder, overwriting the demonstration files.
+- [Isometric drawing review](isometric_drawing_review.ipynb) walks through the valve, the complete benchmark and an editable upper tolerance. It writes a separate experimental baseline under `reports/notebook/`.
+- [Engineering change records](engineering_pdf_extraction.ipynb) recreates the original four fictional records, checks references and disciplines, and writes [engineering_register.csv](engineering_register.csv). One record passes and three need review. Running this notebook replaces its four demonstration PDFs and register.
 
-## Expected results
+## Reproduce the sample
 
-| File | Status | Reason |
-| --- | --- | --- |
-| change_001.pdf | REVIEW | Duplicate reference |
-| change_002.pdf | PASS | Demonstration checks passed |
-| change_003.pdf | REVIEW | Missing discipline |
-| change_004.pdf | REVIEW | Duplicate reference |
+```bash
+python -m unittest discover -v
+python tools/generate.py reports/fresh-example
+```
 
-One PASS, three REVIEW records. See [engineering_register.csv](engineering_register.csv).
+The optional generator needs a new destination folder. It creates the individual drawings, control schedule, index and test answers. The checker never reads the test answers.
 
-## Scope and limitations
+## Scope
 
-This is a rule-based educational demonstration, not an AI model or an engineering approval system. Scanned PDFs, complex layouts and other document schemas require additional development. Use human review and validate results before operational use; protect against spreadsheet formula injection and enforce file limits for untrusted input.
+These are synthetic training examples. The isometric reader expects the supplied, unrotated CW-47 text layout. It does not interpret scans, measure geometry from pixels or check piping codes. The sample tolerances are fictional. No result authorises design, fabrication or site work. Validate against independently labelled drawings before any operational use.
 
-All examples are synthetic. No employer documents, templates, code or confidential data are included. AI assistance was used to prepare the demonstration and documentation.
+The [public isometric example](https://www.pipingservice.com/pdf/ISOSample1.pdf) informed the layout. All CW-47 drawings, records and values were created for this project. No employer drawings, templates or project records are included. AI assistance was used to prepare the software, examples and documentation.
 
-Maintained under the Gejix account.
+Maintained by [Gejix](https://github.com/Gejix).
