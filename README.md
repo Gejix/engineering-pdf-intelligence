@@ -1,5 +1,9 @@
 # Engineering PDF Intelligence
 
+[**Open the working demo ↗**](https://gejix.github.io/GeraldJuwah-Portfolio/demos/engineering-pdf-intelligence.html) · [HTML file](docs/index.html) · [More engineering tools](https://gejix.github.io/GeraldJuwah-Portfolio/#projects)
+
+Choose one of 22 drawings, test a different tolerance and see exactly which dimensions move outside the baseline. The browser runs the classifier on text extracted from the sample PDFs. Use the Python checker below for file processing.
+
 Check dimensions on engineering drawings and build a traceable register of change records. Both examples run locally in Python. Every result can be traced to a source PDF.
 
 [Browse the samples](samples/README.md) · [Open all 22 drawings](examples/isometrics/Cairnwell_Isometrics.pdf) · [See the notebook results](isometric_drawing_review.ipynb) · [View the exceptions](examples/isometrics/exceptions.csv)
@@ -84,3 +88,19 @@ These are synthetic training examples. The isometric reader expects the supplied
 The [public isometric example](https://www.pipingservice.com/pdf/ISOSample1.pdf) informed the layout. All CW-47 drawings, records and values were created for this project. No employer drawings, templates or project records are included. AI assistance was used to prepare the software, examples and documentation.
 
 Maintained by [Gejix](https://github.com/Gejix).
+
+## Rebuild the browser version
+
+The browser uses the bundled fictional examples and runs inference locally. Edits last until reset or reload. The Python workflow processes files. Changes to a local dataset require rebuilding the browser example.
+
+Use Python 3.12 and the packages in [requirements.txt](requirements.txt).
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -v
+python build_demo.py
+```
+
+Open `docs/index.html` directly. It includes the model, sample and interface. The portfolio hosts a copy of this file. See [web](web) for readable source.
+
+For an independent check of the bundled model and its sample predictions, run `node test_browser.cjs` with Node.js 20 or newer.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering PDF Intelligence · Gerald Juwah</title>
+<meta name="description" content="Review 142 dimensions from 22 Cairnwell Process Works drawings. Start with D02 on the globe valve and compare 322 mm with its permitted range.">
+<style>/*STYLE*/</style>
+</head><body>
+<header><nav class="wrap" aria-label="Projects">
+<a class="brand" href="https://gejix.github.io/GeraldJuwah-Portfolio/"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="10" fill="#174ee0"/><path d="M21 12H10V28H20V21H16 M30 12V27H24" stroke="white" stroke-width="3" fill="none"/></svg>Gerald Juwah<span> / AI lab</span></a>
+<div class="row"><a href="https://gejix.github.io/GeraldJuwah-Portfolio/#projects">All demos</a><a href="https://github.com/Gejix/engineering-pdf-intelligence">GitHub ↗</a></div></nav></header>
+<main class="wrap"><div class="top"><div>
+<div class="kicker">01 / 06 &nbsp; · &nbsp; Drawing review · Naive Bayes</div>
+<h1>Engineering PDF Intelligence</h1><p>Review 142 dimensions from 22 Cairnwell Process Works drawings. Start with D02 on the globe valve and compare 322 mm with its permitted range.</p></div>
+<div class="row"><button id="reset">Reset sample</button><button class="primary" id="export">Export CSV</button></div>
+</div><div id="stats" class="stats" role="status" aria-live="polite"></div>
+<noscript>This interactive example needs JavaScript. See the GitHub repository for the sample reports.</noscript>
+<div class="grid"><aside><h2>Drawing review</h2>
+<label>Choose a sheet<select id="sheet"></select></label>
+<label>Dimension to inspect<select id="key"></select></label>
+<div class="notice" id="finding" aria-live="polite"></div>
+<label for="width"><output id="widthVal"></output>Tolerance scale<input id="width" type="range" min="0" max="300" step="5"></label><p>100% uses baseline B01. Move the slider to scale the upper and lower allowances on all 22 sheets. The printed readings stay fixed.</p>
+<label>Try a different description<textarea rows="4" id="desc" maxlength="450"></textarea></label>
+<div class="notice" id="routing" aria-live="polite"></div>
+<p>Only the suggested drawing family changes with the description. The drawing ID selects the baseline.</p></aside><div style="min-width:0"><article><div class="heading"><h2 id="current"></h2><a id="pdf" class="button" download>Download sheet PDF</a></div>
+<figure><a href="#paper" id="paper" aria-label="Zoom drawing in or out"><img id="preview" alt="Selected A3 drawing"></a>
+<figcaption id="hint">Select the drawing to zoom. The table below comes from its PDF text layer.</figcaption></figure></article><article><div class="heading"><h2>Dimension checks</h2><span class="mono" id="sheetState"></span></div><div class="scroll" tabindex="0" role="region" aria-label="Dimension checks"><table><thead><tr><th scope="col">Key</th><th scope="col">Measurement</th><th scope="col">Read (mm)</th><th scope="col">Allowed (mm)</th><th scope="col">Result</th></tr></thead><tbody id="rows"></tbody></table></div><div class="caption">Select a key to inspect the difference. The CSV includes all 22 sheets.</div></article></div></div>
+<details><summary>How the model works and where it can fail</summary><p>Python reads the dimensions and checks repeated callouts on the original PDF sheets during the build. The viewer includes those readings and the actual files. Download a sheet to compare the source. For another compatible file, run the Python checker.</p>
+<p>A multinomial Naive Bayes model trained on 20 labelled descriptions suggests a family from the title and parts list. Unfamiliar text can give a wrong answer. The tolerance test uses explicit inclusive limits. Scaling allowances is a what-if exercise. The specimens and limits are fictional and confer no fabrication approval.</p><p><a href="https://github.com/Gejix/engineering-pdf-intelligence#readme">Method and Python instructions ↗</a></p></details>
+</main><footer class="wrap"><span>Fictional data · Runs in this browser · Changes reset on reload</span><span><a href="https://github.com/Gejix/engineering-pdf-intelligence/blob/main/baselines/B01.csv">Baseline B01</a> &nbsp; · &nbsp; <a href="https://github.com/Gejix/engineering-pdf-intelligence/blob/main/examples/isometrics/Cairnwell_Isometrics.pdf">All drawings</a></span></footer>
+<script type="application/json" id="sample">/*SAMPLE*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>
